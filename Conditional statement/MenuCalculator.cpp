@@ -33,13 +33,21 @@ int main(){
       case 4:
         cout<<"Enter the numbers : "<< endl;
         cin>>a>>b;
-        cout<<"The division is : "<< a/b<<endl;
+        if(b == 0){
+          cout<<"cannot divide by 0\n";
+        } else {
+          cout<<"The division is : "<< a/b<<endl;
+        }
         break;
 
       case 5:
         cout<<"Enter the numbers : "<< endl;
         cin>>a>>b;
-        cout<<"The reminder is : "<< a%b<<endl;
+        if(b == 0){
+          cout<<"cannot find reminder by 0\n";
+        } else {
+          cout<<"The reminder is : "<< a/b<<endl;
+        }
         break;
 
       case 6:
