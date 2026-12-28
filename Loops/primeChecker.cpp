@@ -5,10 +5,8 @@ int main(){
   cout<<"Enter a number : ";
   cin>>n;
 
-  if(n <= 0){
+  if(n <= 0 || n == 1){
     cout<<"Not a Prime\n";
-  } else if(n == 1){
-    cout<<"Prime number\n";
   } else {
     for(int i = 1; i <= n; i++){
       if(n % i == 0){
